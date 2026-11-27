@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Real Black Friday Deals, Checked</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with real prices checked on 27 Nov 2026, an honest verdict on every deal, and links to the store.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday &middot; 27 Nov 2026 &middot; Cyber Monday 30 Nov</p>
+    <h1>Deal Lantern</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand — with an honest verdict on every one. If a price is a genuine low, we say so. If the &ldquo;was&rdquo; price is padded, we say that too.</p>
+    <div class="stats">
+      <div class="stat"><strong id="stat-deals">0</strong><span>checked deals</span></div>
+      <div class="stat"><strong id="stat-newlow">0</strong><span>new lowest prices</span></div>
+      <div class="stat"><strong id="stat-avg">0%</strong><span>average discount</span></div>
+      <div class="stat"><strong id="stat-saved">$0</strong><span>total savings listed</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <div class="row">
+      <label class="grow">Search
+        <input id="q" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;OLED&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="cat"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Min. discount
+        <select id="min">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="best">Best deals first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="price-low">Lowest price</option>
+          <option value="saved">Most dollars saved</option>
+        </select>
+      </label>
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+    <p id="count-line" class="count" aria-live="polite"></p>
+  </section>
+
+  <div id="grid" class="grid"></div>
+
+  <section class="legend" aria-label="How to read a verdict">
+    <h2>How to read a verdict</h2>
+    <ul>
+      <li><span class="chip chip-new-low">New low</span> — the lowest price we have seen for this listing.</li>
+      <li><span class="chip chip-strong">Strong deal</span> — a deep, genuine cut on a fairly priced item.</li>
+      <li><span class="chip chip-routine">Routine cut</span> — a normal seasonal discount, worth it if you need it now.</li>
+      <li><span class="chip chip-inflated">Inflated sale</span> — the &ldquo;was&rdquo; price looks padded; judge it by the sale price alone.</li>
+    </ul>
+    <p id="checked-note" class="note"></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Deal Lantern is an independent finder built for Black Friday week 2026. Every price was read on 27 Nov 2026 from the named store or from a deals source that names the store; each card cites its source. Prices change fast — confirm the price at the store before you buy. Store names belong to their owners; links go to the store's own listing search for the exact product.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
